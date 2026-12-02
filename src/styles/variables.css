@@ -1,0 +1,27 @@
+:root {
+    --color-bg-page: #dff4ff;
+    --color-bg-card: #ffffff;
+    --color-border-card: #1d90ff;
+    --color-border-input: #8c8c8c;
+    --color-divider: #c7c7c7;
+
+    --color-primary: #216bff;
+    --color-primary-hover: #1457db;
+    --color-danger: #ff267e;
+    --color-danger-hover: #e01668;
+
+    --color-text-main: #222222;
+    --color-text-muted: #555555;
+    --color-text-white: #ffffff;
+
+    --color-modal-overlay: rgba(25, 110, 255, 0.42);
+
+    --shadow-card: 0 4px 10px rgba(0, 45, 100, 0.12);
+    --shadow-comment: 0 2px 6px rgba(0, 45, 100, 0.1);
+
+    --radius-card: 16px;
+    --radius-control: 12px;
+
+    --font-family: 'Montserrat', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    --transition-fast: 0.2s ease;
+}

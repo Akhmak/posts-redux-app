@@ -1,0 +1,75 @@
+.overlay {
+    position: fixed;
+    inset: 0;
+    background-color: var(--color-modal-overlay);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    z-index: 1000;
+}
+
+.modal {
+    width: 100%;
+    max-width: 740px;
+    background-color: var(--color-bg-card);
+    border: 1.5px solid var(--color-border-card);
+    border-radius: var(--radius-card);
+    box-shadow: 0 12px 32px rgba(0, 35, 95, 0.2);
+    padding: 24px 20px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.textarea {
+    width: 100%;
+    min-height: 96px;
+    padding: 12px 16px;
+    border: 1px solid var(--color-border-input);
+    border-radius: var(--radius-control);
+    font-size: 20px;
+    line-height: 1.38;
+    color: var(--color-text-main);
+    resize: vertical;
+    outline: none;
+    transition: border-color var(--transition-fast);
+}
+
+.textarea:focus {
+    border-color: var(--color-primary);
+}
+
+.actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 18px;
+}
+
+@media (max-width: 768px) {
+    .textarea {
+        font-size: 17px;
+    }
+}
+
+@media (max-width: 480px) {
+    .overlay {
+        padding: 12px;
+    }
+
+    .modal {
+        padding: 16px 14px;
+        gap: 14px;
+    }
+
+    .textarea {
+        font-size: 15px;
+        padding: 10px 12px;
+    }
+
+    .actions {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+    }
+}
